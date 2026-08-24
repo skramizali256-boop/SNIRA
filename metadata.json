@@ -1,0 +1,6 @@
+{
+  "name": "SNIRA Fashion & Fine Jewellery Catalog",
+  "description": "Explore SNIRA's curated Indian fashion jewellery catalogue with real-time search, category filtering, customer reviews, wishlist, interactive checkout, live support chat, push discount alerts, and user dashboard.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
